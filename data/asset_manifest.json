@@ -2,5 +2,270 @@
   "pipeline": "AutoAsset Studio",
   "format": "PNG-32bit-RGBA",
   "pivot": "bottom_center",
-  "assets": {}
+  "assets": {
+    "res://assets/sprites/gnomes/base/torso.png": {
+      "status": "final",
+      "resolution": [
+        64,
+        64
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/gnomes/base/head.png": {
+      "status": "final",
+      "resolution": [
+        64,
+        64
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/gnomes/base/hat.png": {
+      "status": "final",
+      "resolution": [
+        80,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/gnomes/base/beard.png": {
+      "status": "final",
+      "resolution": [
+        64,
+        64
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/gnomes/base/arm_front.png": {
+      "status": "final",
+      "resolution": [
+        48,
+        48
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/gnomes/base/arm_back.png": {
+      "status": "final",
+      "resolution": [
+        48,
+        48
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/gnomes/base/leg_left.png": {
+      "status": "final",
+      "resolution": [
+        48,
+        48
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/gnomes/base/leg_right.png": {
+      "status": "final",
+      "resolution": [
+        48,
+        48
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/gnomes/base/pipe.png": {
+      "status": "final",
+      "resolution": [
+        48,
+        48
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_lantern_stage_0.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_lantern_stage_1.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_lantern_stage_2.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_lantern_stage_3.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_0.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_1.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_2.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_3.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_pitch_cap_stage_0.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_pitch_cap_stage_1.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_pitch_cap_stage_2.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_pitch_cap_stage_3.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_0.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_1.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_2.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_3.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_0.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_1.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_2.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_3.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/enemies/shadow_crawler/body.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/enemies/spore_stalker/body.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/enemies/abyssal_leech/body.png": {
+      "status": "final",
+      "resolution": [
+        96,
+        96
+      ],
+      "pivot": "bottom_center"
+    },
+    "res://assets/icons/ui/game_icon.png": {
+      "status": "final",
+      "resolution": [
+        128,
+        128
+      ],
+      "pivot": "bottom_center"
+    }
+  }
 }
