@@ -1,0 +1,63 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/IdleRulesPanelController.gd" id="1_rules_ui"]
+
+[node name="IdleRulesPanel" type="PanelContainer"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -150.0
+offset_right = 220.0
+offset_bottom = 150.0
+script = ExtResource("1_rules_ui")
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 14
+
+[node name="VBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="HBoxContainer" parent="Margin/VBox"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Margin/VBox/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Regras da IA Idle"
+
+[node name="CloseButton" type="Button" parent="Margin/VBox/Header"]
+layout_mode = 2
+text = "Fechar"
+
+[node name="PotionLabel" type="Label" parent="Margin/VBox"]
+layout_mode = 2
+text = "Usar Poção Automática se HP < 40%"
+
+[node name="PotionSlider" type="HSlider" parent="Margin/VBox"]
+layout_mode = 2
+min_value = 10.0
+max_value = 80.0
+value = 40.0
+
+[node name="BucketLabel" type="Label" parent="Margin/VBox"]
+layout_mode = 2
+text = "Chamar Balde Automático se HP < 25%"
+
+[node name="BucketSlider" type="HSlider" parent="Margin/VBox"]
+layout_mode = 2
+min_value = 10.0
+max_value = 60.0
+value = 25.0
+
+[node name="AutoCraftCheck" type="CheckButton" parent="Margin/VBox"]
+layout_mode = 2
+button_pressed = true
+text = "Reabastecer Bancada Automaticamente"

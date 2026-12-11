@@ -1,0 +1,84 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/HUDController.gd" id="1_hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/CraftingMenu.tscn" id="2_craft"]
+[ext_resource type="PackedScene" path="res://scenes/ui/IdleRulesPanel.tscn" id="3_rules"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="TopBar" type="PanelContainer" parent="."]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 48.0
+
+[node name="HBox" type="HBoxContainer" parent="TopBar"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="GoldLabel" type="Label" parent="TopBar/HBox"]
+layout_mode = 2
+text = "Ouro: 50"
+
+[node name="WaterLabel" type="Label" parent="TopBar/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Água T1: 12 | T2: 0 | T3: 0"
+
+[node name="HPBar" type="ProgressBar" parent="TopBar/HBox"]
+custom_minimum_size = Vector2(180, 24)
+layout_mode = 2
+value = 100.0
+
+[node name="ModeButton" type="Button" parent="TopBar/HBox"]
+layout_mode = 2
+text = "Modo: IDLE (Tab)"
+
+[node name="BottomBar" type="PanelContainer" parent="."]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -52.0
+
+[node name="HBox" type="HBoxContainer" parent="BottomBar"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="AreaButton" type="Button" parent="BottomBar/HBox"]
+layout_mode = 2
+text = "Descer ao Poço (5m)"
+
+[node name="BucketButton" type="Button" parent="BottomBar/HBox"]
+visible = false
+layout_mode = 2
+text = "Chamar Balde (B)"
+
+[node name="CraftButton" type="Button" parent="BottomBar/HBox"]
+layout_mode = 2
+text = "Oficina & Upgrades"
+
+[node name="RulesButton" type="Button" parent="BottomBar/HBox"]
+layout_mode = 2
+text = "Regras Idle"
+
+[node name="SaveButton" type="Button" parent="BottomBar/HBox"]
+layout_mode = 2
+text = "Salvar"
+
+[node name="StatusBanner" type="Label" parent="."]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -280.0
+offset_top = 60.0
+offset_right = 280.0
+offset_bottom = 92.0
+horizontal_alignment = 1
+
+[node name="CraftingMenu" parent="." instance=ExtResource("2_craft")]
+visible = false
+
+[node name="IdleRulesPanel" parent="." instance=ExtResource("3_rules")]
+visible = false

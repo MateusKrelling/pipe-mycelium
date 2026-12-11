@@ -28,9 +28,15 @@ Registro contínuo de entregas por marco (GDD Seção 6).
 - Montado `GnomeRig2D.tscn` com `Skeleton2D`/`Bone2D` completo (`Bone_Torso`, `Bone_Head`, `Bone_Hat`, `Bone_Beard`, braços, pernas e socket do cachimbo).
 - Implementado `RigAnimator.gd` com as 7 animações MVP, balanço secundário e shader `hit_flash.gdshader`, integrado via `SubViewport` em `Gnome.tscn`.
 
-## Próximos Marcos
+## [M6] Persistência & Progresso Offline — Concluído
+- Implementadas `HUD.tscn` (`HUDController.gd`), `CraftingMenu.tscn` (`CraftingMenuController.gd`) e `IdleRulesPanel.tscn` (`IdleRulesPanelController.gd`).
+- Integrada `HUD.tscn` em `Main.tscn` com feedback de progresso offline, alertas do balde, alternância Idle/Manual, oficina, escambo e regras customizáveis da IA.
+- Validada integridade referencial de todos os schemas JSON em `res://data/` e de todas as referências `res://` nas cenas e `project.godot`.
+
+## Marcos Concluídos
+- [x] M1: Fundação do Projeto
 - [x] M2: Cena 2.5D & Movimentação Dual
 - [x] M3: Fazenda de Fungos & Crafting
 - [x] M4: O Poço e Sistema do Balde
 - [x] M5: Integração AutoAsset & Rigging
-- [ ] M6: Persistência & Progresso Offline
+- [x] M6: Persistência & Progresso Offline
