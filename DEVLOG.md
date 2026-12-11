@@ -18,9 +18,14 @@ Registro contínuo de entregas por marco (GDD Seção 6).
 - Implementado `CraftingSystem.gd` e `CraftingStation.tscn` para produção de fumos de cachimbo, chás e poções alquímicas.
 - Integrados canteiros e bancada em `ForestSurface.tscn`.
 
+## [M4] O Poço e Sistema do Balde — Concluído
+- Implementados `EnemyAI.gd`, `WellBucketSystem.gd`, `AquiferPool.gd` e `WellGenerator.gd`.
+- Criadas `EnemyBase.tscn`, `RescueBucket.tscn`, `PulleyNPC.tscn` e `WellDungeon.tscn` com contraste atmosférico abissal.
+- Ciclo completo do balde com alerta sonoro (`bucket_noise_alert`), tempo reduzível por upgrades, embarque e penalidade de derrota.
+
 ## Próximos Marcos
 - [x] M2: Cena 2.5D & Movimentação Dual
 - [x] M3: Fazenda de Fungos & Crafting
-- [ ] M4: O Poço e Sistema do Balde
+- [x] M4: O Poço e Sistema do Balde
 - [ ] M5: Integração AutoAsset & Rigging
 - [ ] M6: Persistência & Progresso Offline
