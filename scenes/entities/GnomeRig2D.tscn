@@ -1,0 +1,104 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/animation/RigAnimator.gd" id="1_anim"]
+[ext_resource type="Shader" path="res://assets/shaders/hit_flash.gdshader" id="2_shader"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gnomes/base/torso.png" id="3_torso"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gnomes/base/head.png" id="4_head"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gnomes/base/hat.png" id="5_hat"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gnomes/base/beard.png" id="6_beard"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gnomes/base/arm_front.png" id="7_arm_f"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gnomes/base/arm_back.png" id="8_arm_b"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gnomes/base/leg_left.png" id="9_leg_l"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gnomes/base/leg_right.png" id="10_leg_r"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gnomes/base/pipe.png" id="11_pipe"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMat_flash"]
+shader = ExtResource("2_shader")
+shader_parameter/flash_amount = 0.0
+
+[node name="GnomeRig" type="Node2D"]
+material = SubResource("ShaderMat_flash")
+position = Vector2(128, 220)
+script = ExtResource("1_anim")
+
+[node name="Skeleton2D" type="Skeleton2D" parent="."]
+
+[node name="Bone_Torso" type="Bone2D" parent="Skeleton2D"]
+position = Vector2(0, -48)
+rest = Transform2D(1, 0, 0, 1, 0, -48)
+
+[node name="TorsoSprite" type="Sprite2D" parent="Skeleton2D/Bone_Torso"]
+use_parent_material = true
+position = Vector2(0, -14)
+texture = ExtResource("3_torso")
+
+[node name="Bone_Head" type="Bone2D" parent="Skeleton2D/Bone_Torso"]
+position = Vector2(0, -44)
+rest = Transform2D(1, 0, 0, 1, 0, -44)
+
+[node name="HeadSprite" type="Sprite2D" parent="Skeleton2D/Bone_Torso/Bone_Head"]
+use_parent_material = true
+position = Vector2(0, -14)
+texture = ExtResource("4_head")
+
+[node name="Bone_Hat" type="Bone2D" parent="Skeleton2D/Bone_Torso/Bone_Head"]
+position = Vector2(0, -34)
+rest = Transform2D(1, 0, 0, 1, 0, -34)
+
+[node name="HatSprite" type="Sprite2D" parent="Skeleton2D/Bone_Torso/Bone_Head/Bone_Hat"]
+use_parent_material = true
+position = Vector2(0, -32)
+texture = ExtResource("5_hat")
+
+[node name="Bone_Beard" type="Bone2D" parent="Skeleton2D/Bone_Torso/Bone_Head"]
+position = Vector2(0, -2)
+rest = Transform2D(1, 0, 0, 1, 0, -2)
+
+[node name="BeardSprite" type="Sprite2D" parent="Skeleton2D/Bone_Torso/Bone_Head/Bone_Beard"]
+use_parent_material = true
+position = Vector2(0, 14)
+texture = ExtResource("6_beard")
+
+[node name="Bone_Arm_Front" type="Bone2D" parent="Skeleton2D/Bone_Torso"]
+position = Vector2(14, -26)
+rest = Transform2D(1, 0, 0, 1, 14, -26)
+
+[node name="ArmFrontSprite" type="Sprite2D" parent="Skeleton2D/Bone_Torso/Bone_Arm_Front"]
+use_parent_material = true
+position = Vector2(0, 12)
+texture = ExtResource("7_arm_f")
+
+[node name="PipeSocket" type="Sprite2D" parent="Skeleton2D/Bone_Torso/Bone_Arm_Front"]
+use_parent_material = true
+position = Vector2(16, 22)
+texture = ExtResource("11_pipe")
+
+[node name="Bone_Arm_Back" type="Bone2D" parent="Skeleton2D/Bone_Torso"]
+z_index = -1
+position = Vector2(-14, -26)
+rest = Transform2D(1, 0, 0, 1, -14, -26)
+
+[node name="ArmBackSprite" type="Sprite2D" parent="Skeleton2D/Bone_Torso/Bone_Arm_Back"]
+use_parent_material = true
+position = Vector2(0, 12)
+texture = ExtResource("8_arm_b")
+
+[node name="Bone_Leg_Left" type="Bone2D" parent="Skeleton2D/Bone_Torso"]
+z_index = -1
+position = Vector2(-10, 14)
+rest = Transform2D(1, 0, 0, 1, -10, 14)
+
+[node name="LegLeftSprite" type="Sprite2D" parent="Skeleton2D/Bone_Torso/Bone_Leg_Left"]
+use_parent_material = true
+position = Vector2(0, 16)
+texture = ExtResource("9_leg_l")
+
+[node name="Bone_Leg_Right" type="Bone2D" parent="Skeleton2D/Bone_Torso"]
+z_index = -1
+position = Vector2(10, 14)
+rest = Transform2D(1, 0, 0, 1, 10, 14)
+
+[node name="LegRightSprite" type="Sprite2D" parent="Skeleton2D/Bone_Torso/Bone_Leg_Right"]
+use_parent_material = true
+position = Vector2(0, 16)
+texture = ExtResource("10_leg_r")

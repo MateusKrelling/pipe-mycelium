@@ -23,9 +23,14 @@ Registro contínuo de entregas por marco (GDD Seção 6).
 - Criadas `EnemyBase.tscn`, `RescueBucket.tscn`, `PulleyNPC.tscn` e `WellDungeon.tscn` com contraste atmosférico abissal.
 - Ciclo completo do balde com alerta sonoro (`bucket_noise_alert`), tempo reduzível por upgrades, embarque e penalidade de derrota.
 
+## [M5] Integração AutoAsset & Rigging — Concluído
+- Gerados 33 assets PNG 32-bit transparentes com pivô centro-inferior (partes modulares do gnomo, 5 fungos em 4 estágios, 3 inimigos e ícone) registrados em `data/asset_manifest.json`.
+- Montado `GnomeRig2D.tscn` com `Skeleton2D`/`Bone2D` completo (`Bone_Torso`, `Bone_Head`, `Bone_Hat`, `Bone_Beard`, braços, pernas e socket do cachimbo).
+- Implementado `RigAnimator.gd` com as 7 animações MVP, balanço secundário e shader `hit_flash.gdshader`, integrado via `SubViewport` em `Gnome.tscn`.
+
 ## Próximos Marcos
 - [x] M2: Cena 2.5D & Movimentação Dual
 - [x] M3: Fazenda de Fungos & Crafting
 - [x] M4: O Poço e Sistema do Balde
-- [ ] M5: Integração AutoAsset & Rigging
+- [x] M5: Integração AutoAsset & Rigging
 - [ ] M6: Persistência & Progresso Offline
