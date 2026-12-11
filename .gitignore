@@ -1,0 +1,25 @@
+# Godot 4+ specific ignores
+.godot/
+.import/
+*.translation
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# Export and local binaries
+builds/
+export_presets.cfg
+*.exe
+*.x86_64
+*.pck
+*.zip
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

@@ -1,0 +1,47 @@
+{
+  "fungus_lantern": {
+    "name": "Cogumelo-Lanterna",
+    "required_water_tier": 1,
+    "growth_time_sec": 45,
+    "yield_min": 2,
+    "yield_max": 4,
+    "sell_value": 8,
+    "bioluminescent": true
+  },
+  "fungus_smoke_bolete": {
+    "name": "Boleto-Fumaça",
+    "required_water_tier": 1,
+    "growth_time_sec": 60,
+    "yield_min": 2,
+    "yield_max": 3,
+    "sell_value": 12,
+    "bioluminescent": false
+  },
+  "fungus_pitch_cap": {
+    "name": "Chapéu-de-Breu",
+    "required_water_tier": 2,
+    "growth_time_sec": 95,
+    "yield_min": 1,
+    "yield_max": 3,
+    "sell_value": 28,
+    "bioluminescent": false
+  },
+  "fungus_crimson_mycelium": {
+    "name": "Micélio-Rubro",
+    "required_water_tier": 2,
+    "growth_time_sec": 120,
+    "yield_min": 1,
+    "yield_max": 3,
+    "sell_value": 42,
+    "bioluminescent": true
+  },
+  "fungus_abyssal_crown": {
+    "name": "Coroa Abissal",
+    "required_water_tier": 3,
+    "growth_time_sec": 180,
+    "yield_min": 1,
+    "yield_max": 2,
+    "sell_value": 95,
+    "bioluminescent": true
+  }
+}

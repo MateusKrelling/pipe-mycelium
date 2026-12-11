@@ -1,0 +1,29 @@
+{
+  "pulley_gears": {
+    "name": "Engrenagens da Roldana",
+    "description": "Reduz o tempo de descida do balde de resgate em 1.2s por nível.",
+    "max_level": 4,
+    "base_cost": 40,
+    "cost_multiplier": 1.8,
+    "effect_type": "bucket_descent_reduction_sec",
+    "effect_per_level": 1.2
+  },
+  "gnome_tools": {
+    "name": "Ferramentas de Micélio",
+    "description": "Aumenta o dano de combate e a velocidade de cultivo em 20% por nível.",
+    "max_level": 5,
+    "base_cost": 35,
+    "cost_multiplier": 1.75,
+    "effect_type": "tool_efficiency",
+    "effect_per_level": 0.2
+  },
+  "backpack_capacity": {
+    "name": "Mochila Reforçada",
+    "description": "Aumenta a capacidade de transporte de água e esporos no Poço.",
+    "max_level": 5,
+    "base_cost": 30,
+    "cost_multiplier": 1.65,
+    "effect_type": "carry_capacity",
+    "effect_per_level": 10.0
+  }
+}

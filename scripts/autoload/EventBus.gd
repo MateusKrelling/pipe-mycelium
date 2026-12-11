@@ -1,0 +1,21 @@
+extends Node
+## Barramento global desacoplado de sinais do jogo (EventBus).
+
+signal mode_changed(is_manual: bool)
+signal area_changed(area_name: String)
+signal crop_planted(plot_id: String, fungus_id: String)
+signal crop_watered(plot_id: String, water_tier: int)
+signal crop_harvested(fungus_id: String, quantity: int)
+signal recipe_crafted(recipe_id: String, quantity: int)
+signal item_sold(item_id: String, quantity: int, gold_earned: int)
+signal upgrade_purchased(upgrade_id: String, new_level: int)
+signal water_collected(tier: int, quantity: float)
+signal bucket_called(depth: float)
+signal bucket_noise_alert(origin: Vector3, radius: float)
+signal bucket_arrived()
+signal gnome_extracted(collected_loot: Dictionary)
+signal gnome_fainted()
+signal gnome_hp_changed(current_hp: float, max_hp: float)
+signal gold_changed(new_gold: int)
+signal inventory_changed()
+signal offline_progress_applied(summary: Dictionary)

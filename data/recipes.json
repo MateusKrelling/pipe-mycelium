@@ -1,0 +1,102 @@
+{
+  "brew_mist_blend": {
+    "name": "Mistura da Bruma",
+    "category": "pipe_blend",
+    "ingredients": {
+      "fungus_lantern": 2
+    },
+    "craft_time_sec": 15,
+    "effect_type": "evasion_bonus",
+    "effect_value": 0.15,
+    "duration_sec": 120,
+    "sell_value": 25
+  },
+  "brew_ember_herb": {
+    "name": "Erva-Brasa",
+    "category": "pipe_blend",
+    "ingredients": {
+      "fungus_smoke_bolete": 2,
+      "fungus_crimson_mycelium": 1
+    },
+    "craft_time_sec": 22,
+    "effect_type": "fire_damage_bonus",
+    "effect_value": 0.25,
+    "duration_sec": 150,
+    "sell_value": 60
+  },
+  "brew_serene_leaf": {
+    "name": "Folha Serena",
+    "category": "pipe_blend",
+    "ingredients": {
+      "fungus_pitch_cap": 2
+    },
+    "craft_time_sec": 20,
+    "effect_type": "focus_shield",
+    "effect_value": 0.30,
+    "duration_sec": 180,
+    "sell_value": 55
+  },
+  "tea_sweet_moss": {
+    "name": "Chá de Musgo Doce",
+    "category": "infused_tea",
+    "ingredients": {
+      "fungus_lantern": 3
+    },
+    "craft_time_sec": 12,
+    "effect_type": "farm_speed_bonus",
+    "effect_value": 0.25,
+    "duration_sec": 180,
+    "sell_value": 30
+  },
+  "tea_ancient_root": {
+    "name": "Infusão de Raiz Antiga",
+    "category": "infused_tea",
+    "ingredients": {
+      "fungus_pitch_cap": 2,
+      "fungus_abyssal_crown": 1
+    },
+    "craft_time_sec": 30,
+    "effect_type": "regen_and_growth",
+    "effect_value": 0.40,
+    "duration_sec": 240,
+    "sell_value": 150
+  },
+  "potion_crimson_elixir": {
+    "name": "Elixir Rubro",
+    "category": "alchemy_potion",
+    "ingredients": {
+      "fungus_crimson_mycelium": 2
+    },
+    "craft_time_sec": 18,
+    "effect_type": "heal_hp",
+    "effect_value": 45.0,
+    "duration_sec": 0,
+    "sell_value": 75
+  },
+  "potion_acid_spores": {
+    "name": "Frasco de Esporos Ácidos",
+    "category": "alchemy_potion",
+    "ingredients": {
+      "fungus_smoke_bolete": 2,
+      "fungus_pitch_cap": 1
+    },
+    "craft_time_sec": 25,
+    "effect_type": "aoe_damage",
+    "effect_value": 35.0,
+    "duration_sec": 0,
+    "sell_value": 85
+  },
+  "potion_golden_tonic": {
+    "name": "Tônico Áureo",
+    "category": "alchemy_potion",
+    "ingredients": {
+      "fungus_abyssal_crown": 2,
+      "fungus_lantern": 2
+    },
+    "craft_time_sec": 40,
+    "effect_type": "trade_luxury",
+    "effect_value": 1.0,
+    "duration_sec": 0,
+    "sell_value": 260
+  }
+}

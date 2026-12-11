@@ -1,0 +1,36 @@
+{
+  "shadow_crawler": {
+    "name": "Rastejador Umbrático",
+    "min_depth": 5.0,
+    "hp": 40,
+    "damage": 8,
+    "speed": 65.0,
+    "drops": {
+      "fungus_lantern": 0.3
+    },
+    "aggro_on_bucket_noise": true
+  },
+  "spore_stalker": {
+    "name": "Espreitador de Esporos",
+    "min_depth": 15.0,
+    "hp": 70,
+    "damage": 14,
+    "speed": 78.0,
+    "drops": {
+      "fungus_pitch_cap": 0.35,
+      "fungus_crimson_mycelium": 0.2
+    },
+    "aggro_on_bucket_noise": true
+  },
+  "abyssal_leech": {
+    "name": "Sanguessuga Abissal",
+    "min_depth": 31.0,
+    "hp": 110,
+    "damage": 20,
+    "speed": 90.0,
+    "drops": {
+      "fungus_abyssal_crown": 0.25
+    },
+    "aggro_on_bucket_noise": true
+  }
+}
