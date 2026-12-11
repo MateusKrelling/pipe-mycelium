@@ -1,0 +1,61 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/entities/Gnome.tscn" id="1_gnome"]
+
+[sub_resource type="Environment" id="Environment_forest"]
+background_mode = 1
+background_color = Color(0.16, 0.24, 0.19, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.95, 0.88, 0.72, 1)
+ambient_light_energy = 0.75
+fog_enabled = true
+fog_light_color = Color(0.75, 0.82, 0.72, 1)
+fog_density = 0.015
+
+[sub_resource type="StandardMaterial3D" id="Mat_forest_ground"]
+albedo_color = Color(0.24, 0.36, 0.22, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_ground"]
+material = SubResource("Mat_forest_ground")
+size = Vector3(26, 0.4, 18)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ground"]
+size = Vector3(26, 0.4, 18)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_well"]
+top_radius = 1.6
+bottom_radius = 1.8
+height = 1.1
+
+[node name="ForestSurface" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_forest")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866, -0.354, 0.354, 0, 0.707, 0.707, -0.5, -0.612, 0.612, 6, 12, 8)
+light_color = Color(1, 0.93, 0.8, 1)
+light_energy = 1.35
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.766044, 0.642788, 0, -0.642788, 0.766044, 0, 11.5, 13.5)
+projection = 1
+size = 14.0
+
+[node name="Ground" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+
+[node name="GroundMesh" type="MeshInstance3D" parent="Ground"]
+mesh = SubResource("BoxMesh_ground")
+
+[node name="GroundCollision" type="CollisionShape3D" parent="Ground"]
+shape = SubResource("BoxShape3D_ground")
+
+[node name="WellMouth" type="MeshInstance3D" parent="." groups=["well_entrance"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0.55, -2.5)
+mesh = SubResource("CylinderMesh_well")
+
+[node name="Gnome" parent="." instance=ExtResource("1_gnome")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 1.5)

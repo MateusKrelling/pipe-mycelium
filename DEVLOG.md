@@ -8,8 +8,13 @@ Registro contínuo de entregas por marco (GDD Seção 6).
 - Criados schemas JSON orientados a dados em `res://data/`: `fungi.json`, `recipes.json`, `enemies.json`, `upgrades.json` e `asset_manifest.json`.
 - Implementados singletons autoload com tipagem estática obrigatória: `EventBus.gd`, `DataManager.gd`, `GameState.gd` e `SaveManager.gd`.
 
+## [M2] Cena 2.5D & Movimentação Dual — Concluído
+- Criada `ForestSurface.tscn` com `Camera3D` ortográfica inclinada a 40°, iluminação acolhedora e geometria 3D base.
+- Implementados `PlayerInputController.gd`, `GnomeAI.gd` (FSM completa para Bosque e Poço) e `GnomeController.gd`.
+- Criadas `Gnome.tscn` (billboard 2.5D via `SubViewport`) e `Main.tscn` com `MainController.gd`.
+
 ## Próximos Marcos
-- [ ] M2: Cena 2.5D & Movimentação Dual
+- [x] M2: Cena 2.5D & Movimentação Dual
 - [ ] M3: Fazenda de Fungos & Crafting
 - [ ] M4: O Poço e Sistema do Balde
 - [ ] M5: Integração AutoAsset & Rigging
