@@ -11,7 +11,6 @@ extends CharacterBody3D
 @onready var input_controller: PlayerInputController = $PlayerInputController
 @onready var ai_controller: GnomeAI = $GnomeAI
 @onready var visual_sprite: Sprite3D = $BillboardSprite
-@onready var rig_viewport: SubViewport = $RigViewport
 
 var is_dashing: bool = false
 var is_invulnerable: bool = false
@@ -19,6 +18,7 @@ var _dash_timer: float = 0.0
 var _dash_cd_timer: float = 0.0
 var _dash_dir: Vector3 = Vector3.RIGHT
 var _current_anim: String = "idle"
+var _anim_frame_timer: float = 0.0
 var is_riding_bucket: bool = false
 
 
@@ -29,8 +29,6 @@ func _ready() -> void:
 	input_controller.dash_requested.connect(_on_manual_dash)
 	input_controller.bucket_call_requested.connect(_on_bucket_call_requested)
 	EventBus.mode_changed.connect(_on_mode_changed)
-	if visual_sprite != null and rig_viewport != null:
-		visual_sprite.texture = rig_viewport.get_texture()
 
 
 func _physics_process(delta: float) -> void:
@@ -157,10 +155,15 @@ func _update_facing(x_dir: float) -> void:
 
 
 func _play_rig_animation(anim_name: String) -> void:
-	if _current_anim == anim_name and anim_name != "hurt" and anim_name != "attack":
-		return
 	_current_anim = anim_name
-	if rig_viewport != null and rig_viewport.get_child_count() > 0:
-		var rig: Node = rig_viewport.get_child(0)
-		if rig.has_method("play_animation"):
-			rig.call("play_animation", anim_name)
+	if visual_sprite == null:
+		return
+	if anim_name == "hurt":
+		visual_sprite.modulate = Color(1.0, 0.4, 0.4, 1.0)
+		var tw: Tween = create_tween()
+		tw.tween_property(visual_sprite, "modulate", Color.WHITE, 0.16)
+		return
+	var fps: float = 16.0 if anim_name in ["walk", "work", "attack"] else 10.0
+	_anim_frame_timer += get_physics_process_delta_time() * fps
+	if visual_sprite.hframes > 1:
+		visual_sprite.frame = int(_anim_frame_timer) % visual_sprite.hframes

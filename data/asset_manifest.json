@@ -1,270 +1,371 @@
 {
-  "pipeline": "AutoAsset Studio",
+  "pipeline": "AutoAsset Studio (https://mateuskrelling.github.io/criador-assets-jogos/)",
   "format": "PNG-32bit-RGBA",
+  "style": "Don't Starve (nanquim rabiscado, hachuras cruzadas, paleta pergaminho)",
   "pivot": "bottom_center",
   "assets": {
-    "res://assets/sprites/gnomes/base/torso.png": {
+    "res://assets/sprites/gnomes/base/gnomo_heroi_ds.png": {
+      "source_id": "gnomo-heroi-ds",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/gnomo-heroi-ds/gnomo-heroi-ds.png",
+      "hash": "10b5d2a134942c1d82073224c6dd29af28441d33aac1178e1b08a58f0a5030cc",
       "status": "final",
+      "style": "dont-starve",
       "resolution": [
-        64,
-        64
+        256,
+        256
       ],
+      "frames": 16,
+      "fps": 16,
       "pivot": "bottom_center"
     },
-    "res://assets/sprites/gnomes/base/head.png": {
+    "res://assets/sprites/gnomes/base/gnomo_heroi_ds_spritesheet.png": {
+      "source_id": "gnomo-heroi-ds",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/gnomo-heroi-ds/gnomo-heroi-ds.spritesheet.png",
+      "hash": "10b5d2a134942c1d82073224c6dd29af28441d33aac1178e1b08a58f0a5030cc",
       "status": "final",
+      "style": "dont-starve",
       "resolution": [
-        64,
-        64
+        256,
+        256
       ],
+      "frames": 16,
+      "fps": 16,
       "pivot": "bottom_center"
     },
-    "res://assets/sprites/gnomes/base/hat.png": {
+    "res://assets/sprites/gnomes/pulley_npc_ds.png": {
+      "source_id": "npc-bramble-ds",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/npc-bramble-ds/npc-bramble-ds.png",
+      "hash": "c10e27e322b7a1ce11d913f594682066bd48b05d186027c93ab682dd3767cb08",
       "status": "final",
+      "style": "dont-starve",
       "resolution": [
-        80,
-        96
+        256,
+        256
       ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/gnomes/base/beard.png": {
-      "status": "final",
-      "resolution": [
-        64,
-        64
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/gnomes/base/arm_front.png": {
-      "status": "final",
-      "resolution": [
-        48,
-        48
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/gnomes/base/arm_back.png": {
-      "status": "final",
-      "resolution": [
-        48,
-        48
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/gnomes/base/leg_left.png": {
-      "status": "final",
-      "resolution": [
-        48,
-        48
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/gnomes/base/leg_right.png": {
-      "status": "final",
-      "resolution": [
-        48,
-        48
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/gnomes/base/pipe.png": {
-      "status": "final",
-      "resolution": [
-        48,
-        48
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_lantern_stage_0.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_lantern_stage_1.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_lantern_stage_2.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_lantern_stage_3.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_0.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_1.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_2.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_3.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_pitch_cap_stage_0.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_pitch_cap_stage_1.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_pitch_cap_stage_2.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_pitch_cap_stage_3.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_0.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_1.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_2.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_3.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_0.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_1.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_2.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
-      "pivot": "bottom_center"
-    },
-    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_3.png": {
-      "status": "final",
-      "resolution": [
-        96,
-        96
-      ],
+      "frames": 16,
+      "fps": 16,
       "pivot": "bottom_center"
     },
     "res://assets/sprites/enemies/shadow_crawler/body.png": {
+      "source_id": "inimigo-aranha-ds",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/inimigo-aranha-ds/inimigo-aranha-ds.png",
+      "hash": "9a0e38c5f2f8c9052c2e099f50f3afe6ba36f09a46c9241d74ceaf52331aa118",
       "status": "final",
+      "style": "dont-starve",
       "resolution": [
-        96,
-        96
+        256,
+        256
       ],
+      "frames": 16,
+      "fps": 16,
       "pivot": "bottom_center"
     },
     "res://assets/sprites/enemies/spore_stalker/body.png": {
+      "source_id": "inimigo-espectro-ds",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/inimigo-espectro-ds/inimigo-espectro-ds.png",
+      "hash": "5508846822d861054b08b5cff45f77e16afb7f6be5ddcac5075e8e4d92d15bdc",
       "status": "final",
+      "style": "dont-starve",
       "resolution": [
-        96,
-        96
+        256,
+        256
       ],
+      "frames": 16,
+      "fps": 16,
       "pivot": "bottom_center"
     },
     "res://assets/sprites/enemies/abyssal_leech/body.png": {
+      "source_id": "inimigo-limo-ds",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/inimigo-limo-ds/inimigo-limo-ds.png",
+      "hash": "8663e6ca953d06ef157e2184096660803e56cafb0a49117b10c5c541262e1ec4",
       "status": "final",
+      "style": "dont-starve",
       "resolution": [
-        96,
-        96
+        256,
+        256
       ],
+      "frames": 16,
+      "fps": 16,
       "pivot": "bottom_center"
     },
-    "res://assets/icons/ui/game_icon.png": {
+    "res://assets/sprites/fungi/fungus_lantern_stage_0.png": {
+      "source_id": "fazenda-cogumelo-brilho",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-brilho/fazenda-cogumelo-brilho.png",
+      "hash": "ce9a55a3e22595a945858c115b5a57f42e3563688b50325d2969e6bb59c56a0f",
       "status": "final",
+      "style": "dont-starve",
       "resolution": [
-        128,
-        128
+        32,
+        32
       ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_lantern_stage_1.png": {
+      "source_id": "fazenda-cogumelo-brilho",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-brilho/fazenda-cogumelo-brilho.png",
+      "hash": "ce9a55a3e22595a945858c115b5a57f42e3563688b50325d2969e6bb59c56a0f",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_lantern_stage_2.png": {
+      "source_id": "fazenda-cogumelo-brilho",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-brilho/fazenda-cogumelo-brilho.png",
+      "hash": "ce9a55a3e22595a945858c115b5a57f42e3563688b50325d2969e6bb59c56a0f",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_lantern_stage_3.png": {
+      "source_id": "fazenda-cogumelo-brilho",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-brilho/fazenda-cogumelo-brilho.png",
+      "hash": "ce9a55a3e22595a945858c115b5a57f42e3563688b50325d2969e6bb59c56a0f",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_0.png": {
+      "source_id": "fazenda-cogumelo-dourado",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-dourado/fazenda-cogumelo-dourado.png",
+      "hash": "ca6c87ecd56b78e3b40e45cd84abb5ab6817d76c1bd5f3e2fb9b40a2f7cf0814",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_1.png": {
+      "source_id": "fazenda-cogumelo-dourado",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-dourado/fazenda-cogumelo-dourado.png",
+      "hash": "ca6c87ecd56b78e3b40e45cd84abb5ab6817d76c1bd5f3e2fb9b40a2f7cf0814",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_2.png": {
+      "source_id": "fazenda-cogumelo-dourado",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-dourado/fazenda-cogumelo-dourado.png",
+      "hash": "ca6c87ecd56b78e3b40e45cd84abb5ab6817d76c1bd5f3e2fb9b40a2f7cf0814",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_smoke_bolete_stage_3.png": {
+      "source_id": "fazenda-cogumelo-dourado",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-dourado/fazenda-cogumelo-dourado.png",
+      "hash": "ca6c87ecd56b78e3b40e45cd84abb5ab6817d76c1bd5f3e2fb9b40a2f7cf0814",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_pitch_cap_stage_0.png": {
+      "source_id": "fazenda-cogumelo-lunar",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-lunar/fazenda-cogumelo-lunar.png",
+      "hash": "919aba4b4a2d7fba8eaccadb0fef694663b38fede3a779c19618be7f888c58ba",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_pitch_cap_stage_1.png": {
+      "source_id": "fazenda-cogumelo-lunar",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-lunar/fazenda-cogumelo-lunar.png",
+      "hash": "919aba4b4a2d7fba8eaccadb0fef694663b38fede3a779c19618be7f888c58ba",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_pitch_cap_stage_2.png": {
+      "source_id": "fazenda-cogumelo-lunar",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-lunar/fazenda-cogumelo-lunar.png",
+      "hash": "919aba4b4a2d7fba8eaccadb0fef694663b38fede3a779c19618be7f888c58ba",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_pitch_cap_stage_3.png": {
+      "source_id": "fazenda-cogumelo-lunar",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-lunar/fazenda-cogumelo-lunar.png",
+      "hash": "919aba4b4a2d7fba8eaccadb0fef694663b38fede3a779c19618be7f888c58ba",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_0.png": {
+      "source_id": "fazenda-cogumelo-musgo",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-musgo/fazenda-cogumelo-musgo.png",
+      "hash": "c3091a62971ca2f5dfcd6cf3c048fee073d942fa90484e896296949efa1607f4",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_1.png": {
+      "source_id": "fazenda-cogumelo-musgo",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-musgo/fazenda-cogumelo-musgo.png",
+      "hash": "c3091a62971ca2f5dfcd6cf3c048fee073d942fa90484e896296949efa1607f4",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_2.png": {
+      "source_id": "fazenda-cogumelo-musgo",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-musgo/fazenda-cogumelo-musgo.png",
+      "hash": "c3091a62971ca2f5dfcd6cf3c048fee073d942fa90484e896296949efa1607f4",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_crimson_mycelium_stage_3.png": {
+      "source_id": "fazenda-cogumelo-musgo",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-musgo/fazenda-cogumelo-musgo.png",
+      "hash": "c3091a62971ca2f5dfcd6cf3c048fee073d942fa90484e896296949efa1607f4",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_0.png": {
+      "source_id": "fazenda-cogumelo-rubro",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-rubro/fazenda-cogumelo-rubro.png",
+      "hash": "4f01ee896eecd9da02067e19f46f6aba2b8beefec303ae432bc4593eba64642d",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_1.png": {
+      "source_id": "fazenda-cogumelo-rubro",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-rubro/fazenda-cogumelo-rubro.png",
+      "hash": "4f01ee896eecd9da02067e19f46f6aba2b8beefec303ae432bc4593eba64642d",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_2.png": {
+      "source_id": "fazenda-cogumelo-rubro",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-rubro/fazenda-cogumelo-rubro.png",
+      "hash": "4f01ee896eecd9da02067e19f46f6aba2b8beefec303ae432bc4593eba64642d",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
+      "pivot": "bottom_center"
+    },
+    "res://assets/sprites/fungi/fungus_abyssal_crown_stage_3.png": {
+      "source_id": "fazenda-cogumelo-rubro",
+      "source_url": "https://mateuskrelling.github.io/criador-assets-jogos/assets/fazenda-cogumelo-rubro/fazenda-cogumelo-rubro.png",
+      "hash": "4f01ee896eecd9da02067e19f46f6aba2b8beefec303ae432bc4593eba64642d",
+      "status": "final",
+      "style": "dont-starve",
+      "resolution": [
+        32,
+        32
+      ],
+      "frames": 16,
+      "fps": 10,
       "pivot": "bottom_center"
     }
   }

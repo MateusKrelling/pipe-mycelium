@@ -1,15 +1,12 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=2 format=3]
 
-[sub_resource type="StandardMaterial3D" id="Mat_pulley"]
-albedo_color = Color(0.42, 0.36, 0.28, 1)
-roughness = 0.85
-
-[sub_resource type="BoxMesh" id="BoxMesh_pulley"]
-material = SubResource("Mat_pulley")
-size = Vector3(0.9, 1.5, 0.9)
+[ext_resource type="Texture2D" path="res://assets/sprites/gnomes/pulley_npc_ds.png" id="1_npc"]
 
 [node name="PulleyNPC" type="Node3D"]
 
-[node name="FrameMesh" type="MeshInstance3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
-mesh = SubResource("BoxMesh_pulley")
+[node name="Sprite3D" type="Sprite3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+pixel_size = 0.009
+billboard = 1
+shaded = true
+texture = ExtResource("1_npc")

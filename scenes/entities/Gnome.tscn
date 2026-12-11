@@ -1,16 +1,13 @@
-[gd_scene load_steps=7 format=3]
+[gd_scene load_steps=6 format=3]
 
 [ext_resource type="Script" path="res://scripts/controllers/GnomeController.gd" id="1_ctrl"]
 [ext_resource type="Script" path="res://scripts/controllers/PlayerInputController.gd" id="2_input"]
 [ext_resource type="Script" path="res://scripts/controllers/GnomeAI.gd" id="3_ai"]
-[ext_resource type="PackedScene" path="res://scenes/entities/GnomeRig2D.tscn" id="4_rig"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gnomes/base/gnomo_heroi_ds_spritesheet.png" id="4_ds_sheet"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gnome"]
 radius = 0.45
 height = 1.4
-
-[sub_resource type="ViewportTexture" id="ViewportTexture_rig"]
-viewport_path = NodePath("RigViewport")
 
 [node name="Gnome" type="CharacterBody3D"]
 script = ExtResource("1_ctrl")
@@ -25,16 +22,11 @@ script = ExtResource("2_input")
 [node name="GnomeAI" type="Node" parent="."]
 script = ExtResource("3_ai")
 
-[node name="RigViewport" type="SubViewport" parent="."]
-transparent_bg = true
-size = Vector2i(256, 256)
-render_target_update_mode = 4
-
-[node name="GnomeRig" parent="RigViewport" instance=ExtResource("4_rig")]
-
 [node name="BillboardSprite" type="Sprite3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, 0)
-pixel_size = 0.01
+pixel_size = 0.009
 billboard = 1
 shaded = true
-texture = SubResource("ViewportTexture_rig")
+texture = ExtResource("4_ds_sheet")
+hframes = 16
+frame = 0
