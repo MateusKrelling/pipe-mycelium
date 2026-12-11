@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/farming/FarmPlot.gd" id="1_plot"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_soil"]
+albedo_color = Color(0.28, 0.2, 0.14, 1)
+roughness = 0.95
+
+[sub_resource type="BoxMesh" id="BoxMesh_soil"]
+material = SubResource("Mat_soil")
+size = Vector3(1.8, 0.22, 1.8)
+
+[node name="FarmPlot" type="Node3D"]
+script = ExtResource("1_plot")
+
+[node name="SoilMesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11, 0)
+mesh = SubResource("BoxMesh_soil")
+
+[node name="FungusSprite" type="Sprite3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+visible = false
+pixel_size = 0.012
+billboard = 1
+shaded = true
+
+[node name="BioluminescentLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+visible = false
+light_color = Color(0.4, 0.95, 0.85, 1)
+omni_range = 3.5

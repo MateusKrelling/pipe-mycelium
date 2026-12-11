@@ -13,9 +13,14 @@ Registro contínuo de entregas por marco (GDD Seção 6).
 - Implementados `PlayerInputController.gd`, `GnomeAI.gd` (FSM completa para Bosque e Poço) e `GnomeController.gd`.
 - Criadas `Gnome.tscn` (billboard 2.5D via `SubViewport`) e `Main.tscn` com `MainController.gd`.
 
+## [M3] Fazenda de Fungos & Crafting — Concluído
+- Implementado `FarmPlot.gd` e `FarmPlot.tscn` com validação de tiers de água, crescimento com bônus manual (+20%), colheita e bioluminescência.
+- Implementado `CraftingSystem.gd` e `CraftingStation.tscn` para produção de fumos de cachimbo, chás e poções alquímicas.
+- Integrados canteiros e bancada em `ForestSurface.tscn`.
+
 ## Próximos Marcos
 - [x] M2: Cena 2.5D & Movimentação Dual
-- [ ] M3: Fazenda de Fungos & Crafting
+- [x] M3: Fazenda de Fungos & Crafting
 - [ ] M4: O Poço e Sistema do Balde
 - [ ] M5: Integração AutoAsset & Rigging
 - [ ] M6: Persistência & Progresso Offline
